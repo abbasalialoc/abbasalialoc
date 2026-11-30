@@ -42,9 +42,9 @@ TOGAF® Certified · PMP® · Microsoft Certified: Azure Data Engineer Associate
 
 ### Education
 
-- MSc Engineering & Technology Management, Boğaziçi University
-- BSc Management Information Systems, Boğaziçi University
-- American Robert College of Istanbul, class of 1994
+- **MSc Industrial Engineering, Engineering & Technology Management** · Boğaziçi University, Istanbul · 2005
+- **BSc Management Information Systems** · Boğaziçi University, Istanbul · 2002
+- **American Robert College of Istanbul** · 1994
 
 ### Connect
 
