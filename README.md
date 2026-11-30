@@ -40,6 +40,7 @@ I publish open workshop material for engineers stepping into architecture roles.
 
 TOGAF® Certified · PMP® · Microsoft Certified: Azure Data Engineer Associate · ITIL · Six Sigma
 MSc Engineering & Technology Management and BSc Management Information Systems, Boğaziçi University
+American Robert College of Istanbul, class of 1994
 
 ### Connect
 
